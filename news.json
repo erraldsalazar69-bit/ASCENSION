@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:31:20.055628+00:00",
+  "updated": "2026-12-21T01:13:54.378929+00:00",
   "topics": {
     "WORLD": [
       {
@@ -21,7 +21,13 @@
         "date": "Sun, 20 Dec 2026 16:48:41 GMT"
       },
       {
-        "title": "Box Office Global: 'Avengers: Doomsday' $975M Is 2nd Highest Opening All-Time - Deadline",
+        "title": "Robert Whitaker Leads All-British Podium in London World Cup! - Equnews International",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
+        "source": "Equnews International",
+        "date": "Sun, 20 Dec 2026 22:51:21 GMT"
+      },
+      {
+        "title": "‘Avengers: Doomsday’ $975M WW Is 2nd Highest Opening Of All-Time Behind ‘Endgame’; ‘Dune 3’ $181M WW – Global Box Office Update - Deadline",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
         "source": "Deadline",
         "date": "Sun, 20 Dec 2026 16:30:00 GMT"
@@ -33,16 +39,16 @@
         "date": "Sun, 20 Dec 2026 17:23:00 GMT"
       },
       {
-        "title": "China-LAC cooperation: from consensus to action in global governance - Global Times",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tam1vd3JEOWpvQ0JNbGdHZmZQM2VGWmpRWG5pZVFlV2JoLUVHb1BJd2dDNVM0b2dOVlBPb292LWgzZWxuZDJlTnlqSUdrTXA3aGVSUFJ4UEU3Q3pFb2FNblVR?oc=5",
-        "source": "Global Times",
-        "date": "Sun, 20 Dec 2026 13:33:00 GMT"
-      },
-      {
         "title": "Global patient data helps AI spot rare genetic disorders more accurately - Medical Xpress",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAta20tSExfeHlEZlFrNG1yS2JWTjByUmZmeEplOHo0OF84dzJHOUhRaV9rZWVwNFAzN2RhcjJFOGRqZDl6VUVNV2VVQUFmR2c4VFZYdm41ZFNyTmVtWkF4MXk5eUJNTHlEbzJFVGVCMzdIcU96MjJ1ZDVBUklSUmc?oc=5",
         "source": "Medical Xpress",
         "date": "Sat, 19 Dec 2026 19:00:08 GMT"
+      },
+      {
+        "title": "China-LAC cooperation: from consensus to action in global governance - Global Times",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tam1vd3JEOWpvQ0JNbGdHZmZQM2VGWmpRWG5pZVFlV2JoLUVHb1BJd2dDNVM0b2dOVlBPb292LWgzZWxuZDJlTnlqSUdrTXA3aGVSUFJ4UEU3Q3pFb2FNblVR?oc=5",
+        "source": "Global Times",
+        "date": "Sun, 20 Dec 2026 13:33:00 GMT"
       },
       {
         "title": "World FairField International Festival planned for Feb. 13 - Southeast Iowa Union",
@@ -57,22 +63,16 @@
         "date": "Sat, 19 Dec 2026 11:06:18 GMT"
       },
       {
+        "title": "Kiwi race officials recognised by World Sailing - Live Sail Die",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVGxKZkVEWlNXSGtZNGo3Zk11b3dycEtHbWFINWpCZzdmdjZHRG5Hd01hc1ZEalBJcXlaMVhfb3doUjJzQlBaaFRMckNsUUdab0ZmTTRKQ25IRE9JVzdqcU5jMFJmTzU2YlhZSFdtaGFodlRQMjlNXzdsa0dMMDlwMXVIVkJ3QUVMZE1CWTdkTzJFQQ?oc=5",
+        "source": "Live Sail Die",
+        "date": "Sun, 20 Dec 2026 21:32:11 GMT"
+      },
+      {
         "title": "Agorà Lyric World International Competition returns to Verona with Maria José Siri chairing the jury - Gramilano",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUpKaWY0aTBvV3o4TDVKNE1yTEItUnNuWFFaZTJIUERKSGJoMVNldG1PTmE5SzdXaFJlbmpEYlJnNjRDYThiTUd5aURfbTNGSFl1VG94SGhnRVQybWpubFFoWk1Eckd3d0Fzckk1WVpKdlUyc1VPTE01dWhramxRWDZJOV8?oc=5",
         "source": "Gramilano",
         "date": "Sat, 19 Dec 2026 18:19:04 GMT"
-      },
-      {
-        "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUtWOWRoRXJtY2ZrVC00SW4tbVh3UkVUMzBDdlU5Z21BeExramNyb3hTZi1mMlNUbXlJSmYzWVFUb3hKV21JU2dGS1JlbWJGV01WbTVGUjkybEZQbHVHeTFITkVxMXZNM3pZT296QUNMX3RnQWpwaVNoSGc4eDNyRW5XMHZiOGthT1E?oc=5",
-        "source": "The New York Times",
-        "date": "Sat, 19 Dec 2026 13:00:06 GMT"
-      },
-      {
-        "title": "What does global poverty look like if we rely on the poverty line used in rich countries? - Our World in Data",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYUlGVGpOMjF4Y0NXQi03WGdWREIyT2hPNFlOSVNzWVdoenJMYzQ2Ym9QbTlYQW0tT01Wd2FfUmRyTVdtNXZRcUYzRDc3LW1RZ2tKajZHMU5MR0lmTmdKVmVUaUJtVlhZbzdubVRIM0RMX2EtQWVJb1Q1bXBXZkhjRk5RbVpITjB6SldZcEVFZ2RvZ1hHSVlJSklWNWs4Tk5feW1BNlUzTEwxYVVZUVZqQzNGdS1xWUhJTTZhWkRuUm9WSzlaclBwVg?oc=5",
-        "source": "Our World in Data",
-        "date": "Sat, 19 Dec 2026 00:22:23 GMT"
       }
     ],
     "TECH": [
@@ -83,16 +83,34 @@
         "date": "Sun, 20 Dec 2026 14:00:00 GMT"
       },
       {
-        "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders - Bloomberg",
+        "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense - Bozeman Daily Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUlZtVTBPZWJ0MVYxSWxKSlBQcVV3NVg1YjQ2S09hU3RsSVR0dFFUb2ZqVUR5QzRzX0h6RkVhOWVyWkdkS01ra0k3U0U0V3Zpei1SZlA1Sk1pRW5UWDZxQ2R6VnVnUS1lVTQ5Y19WZ0hmaW9zNlBYR05jTWF4X25wTjJBZENsSERNS2l0MHVaeXlLU0pzMk9Nb2F1TW5yZDdObzFndjgyU1BCa2RqQkRheXBpWUR2ZENyT3dKUE9kaThxREx3V1hXVW5tVFNiRGNVS0s2UUlXT3oyVkY4R01IQUE3UERuVHRuNFZKRHhZZW1DaUZ4bzFMbVBVYXB3UzRJQ3I1NjhZVQ?oc=5",
+        "source": "Bozeman Daily Chronicle",
+        "date": "Mon, 21 Dec 2026 00:07:17 GMT"
+      },
+      {
+        "title": "Executive Cybersecurity Summit to Bring Business and Technology Leaders Together to Rethink Cybersecurity as Business Strategy - INDIA New England News",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYWprUmNObXVCbXlva05fU3pWUUo4OEN0QUxOWWdwbzNFUjFHSS15SHlQN3R5Ul9kVDhaMHVFOElJd1pONERzNU9xbllkUWVyZVNteDhidENnOHV0eVpWcnpya1RSNmFibmJ1eFJrNTc5YlBnejV5dHRPVmJSamNyMnFOakJlUUc5V1F5cU1qaEdNR21fVXgzQ2ZSZjhjTVdOdm13aW5wb0swYVlLU2pMbGg2MkZObUMxNTZvdUVXNWZ3cVBJOGNyOWZBWjBGSklZUWVoQzVESGo1cmp4R1czcV9INHhEcTJ1dUZ3?oc=5",
+        "source": "INDIA New England News",
+        "date": "Sun, 20 Dec 2026 13:32:34 GMT"
+      },
+      {
+        "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders - Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
-        "source": "Bloomberg",
+        "source": "Bloomberg.com",
         "date": "Sun, 20 Dec 2026 18:46:35 GMT"
       },
       {
-        "title": "DeepSeek Is Building a Cybersecurity Model for Restricted Access. The Real Story Is Who Gets to Use It. - Vocal",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDFUeWswbGdHMDVEemVzanJrU3BKcEM4S0p3eUR2dldCaFAzWlNfandTN0hxcG9vQnZwLXQ4RzYwVWt0VmpXbnNqUy1KbzZTQXdjMHhXcVBleHBPQUhnTG54Qk1zRlV0LTY0bHdndWg3OEhRQmt2WjE5OWlnMklNZFM3cTVfSldCOGVHdnkySGtwdDl0eEFVZE1zREtXTkpNZ2ZlbzUzV1NzMzd2dXpWRFBiZlNHZlJ5MlNyNi1kamNnUQ?oc=5",
-        "source": "Vocal",
-        "date": "Sun, 20 Dec 2026 10:12:42 GMT"
+        "title": "Personal AI Agents Emerge as a New Cybersecurity Worry for Indian Companies - Industry Odisha",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUpMLVdVSEtibTZPNDZzdHNVcGtqRUNrRkFhczhrWi1uTTZNVnhGVEJIdTFkOE1kdDlKaC1lakVTZ0pjTUlra0dYSFo0ZlI4cEQyNTJ5eGNrdXo1T25OWl9qTDc5Q3hiSnZmbkVjR2dOOXNZUWhpcFpkVjlueVZzNi1SNVAwcWlwLXRHWUZIeTE4LVNlXzFlbWowRGYtR3ozVURhNGF5WkVwU05uS3lLd29DNG5LZjJQ?oc=5",
+        "source": "Industry Odisha",
+        "date": "Mon, 21 Dec 2026 01:00:05 GMT"
+      },
+      {
+        "title": "AI-powered identity attacks: Why businesses face a new cybersecurity challenge in 2027 - Digital Journal",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1E1NzcwcEdlTmtPOEZHSWI0ZEtRTE5DQVgyWVZxMkNvZ0ZZTURhV1hjOVM4R3dYUjFvSmZxczBRczRJQ3JNMHZTd3B3Tk4wSVc2Nmtsb05YSmRodXMxQ2k2ZGQySGVXenJCQl9mc3RaU21UaVpjWmEtTF9jcUFRT0dqWTN3T0cwRnNoLUZMZmtvU2dLT1liM2R4WGtOWG9Rem9RMjNLUXpGNlVCdVJuRXdUYnlfejV4RDBWU0pxemk0RnM?oc=5",
+        "source": "Digital Journal",
+        "date": "Sun, 20 Dec 2026 22:25:13 GMT"
       },
       {
         "title": "Cartagena to boost AI and cybersecurity for businesses - International Business Times",
@@ -101,10 +119,10 @@
         "date": "Sun, 20 Dec 2026 12:33:35 GMT"
       },
       {
-        "title": "AI-powered cyberattacks surge as Wall Street confronts escalating security threats - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ1cyMTduM3RMLTJ6eGVTNllFeTBqQ0toc1A5T09EREZBbmVma2JTSjY2S3FyXzhEZnItTWpVaElkS1pDVFhmYUk0cEtkeGk5a0ZnSU9uV1A1UXA4N0ItTFdVTUYwRHBuZmx3dEJTV01DR3ktS3paOHdUb3NpR0JYVm9sOXpDM0lXb1JfX2pTY09IWXd6UkxkcGtQYmtqbjgtUnk1QjBiOHQyMXl3cXFtYUVPNjNycFY4dFZhUTIwTEtOUUtxMkFLMmVQV2xVUmgwX1FXRmNqWHZUUV9mcVE?oc=5",
-        "source": "TradingView",
-        "date": "Sun, 20 Dec 2026 13:45:07 GMT"
+        "title": "DeepSeek Is Building a Cybersecurity Model for Restricted Access. The Real Story Is Who Gets to Use It. - Vocal",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDFUeWswbGdHMDVEemVzanJrU3BKcEM4S0p3eUR2dldCaFAzWlNfandTN0hxcG9vQnZwLXQ4RzYwVWt0VmpXbnNqUy1KbzZTQXdjMHhXcVBleHBPQUhnTG54Qk1zRlV0LTY0bHdndWg3OEhRQmt2WjE5OWlnMklNZFM3cTVfSldCOGVHdnkySGtwdDl0eEFVZE1zREtXTkpNZ2ZlbzUzV1NzMzd2dXpWRFBiZlNHZlJ5MlNyNi1kamNnUQ?oc=5",
+        "source": "Vocal",
+        "date": "Sun, 20 Dec 2026 10:12:42 GMT"
       },
       {
         "title": "AI Turns Bug Reports Into a Harder Problem for Cybersecurity Maintainers - dukagjini.com",
@@ -113,34 +131,16 @@
         "date": "Sun, 20 Dec 2026 17:00:11 GMT"
       },
       {
+        "title": "AI-powered cyberattacks surge as Wall Street confronts escalating security threats (XLF) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFhUaEc5OUpmVEZXT2Zfc2t1c2o2UkhIeXhvel9tZlRlWk1sdDdpRHRHLUlKT1lXbWl1UmVDS0hpMURGeUZPYjVxa0daSWlwdUpPdFAxQ0xXbjBISVFHU3RPY1ZyOUdrazFPaEkzdnpQb3BSY2JpMDJLX1JycGZFbjFiQUwyZUxGQlp2WmtjenBZWlU4Wk5KYk9ybDUxYW91b3BCVmt3c24xdE8tbFU0WklTSXlVS3BFcm0zbw?oc=5",
+        "source": "Seeking Alpha",
+        "date": "Sun, 20 Dec 2026 13:45:07 GMT"
+      },
+      {
         "title": "South East Cornerstone IT team tackles cybersecurity, classroom technology - SaskToday.ca",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN1JQa0VnT1RHNHYzSUZycE9SUmlyUE96Um9iSG1xNkVUQjZHSHVzZnFaWE5pWU9nSkI0TE01VGV2Sm9rN3ZKbkhDaHRvSnNCOHNfTUpTWVpta1ZFWDI1ZUdGaVg0djhua3ZLWUJOR1JWcldvdUFaeUo1OWF0THZiNk5KLTUycWJMN2M3dDE2RDBVVGl3THpBQ3pZanBNTjBzYVVXSU5ubUF0ckVWWVlacXQ2QUQtb1dlNEZsQWZpM3lvYk54cl9tSnhFTWVrQQ?oc=5",
         "source": "SaskToday.ca",
         "date": "Sun, 20 Dec 2026 18:14:21 GMT"
-      },
-      {
-        "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc05ZSUpicDl1Nm1EZlItSkMweWNTZXNFd1NNandkY2htYU1zRXBHS01kRGw0TFVlRy12aGlDVDdMSTNXYllHQ19vR3ZGSlZaSHhPZW9tVGtPMGtjaXFDTnJkWG1KRzZDMF84UUx4U2FGNmRDT1BzWWVWY0ZaM0xadzAtT0xveXpEZEJLZ2FzVkducTFkV2hORkFnSVN1QTZrSktDQmsyT2ZUZ2draXc?oc=5",
-        "source": "WSJ",
-        "date": "Sun, 20 Dec 2026 01:40:56 GMT"
-      },
-      {
-        "title": "The Top 27 Security Predictions for 2027 (Part 1) - GovTech",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3BsSExWdkR3R2lrOVUtTzNPamFjUGtkWnhQbkEtTHhPVFd0VjlnNV9xOFFQSnFPdUNjVWU3Wi1JRUxxYzhyVmFFLWVqbkFqWWNiTl9YVUk4Wk45c2tSdmd5blFiUy0wQm1oUHNaZkVKOHVkWXo1ZDhYU19YQ3NmUUJVOVU1b19vNWFMYmswajR0QVVCSDhFamVVVW5tSWxhNnZqRlJ3?oc=5",
-        "source": "GovTech",
-        "date": "Sun, 20 Dec 2026 10:04:36 GMT"
-      },
-      {
-        "title": "Core Technology Leak: 61.1% Expect 3-Year Rival Gain - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPalRGU050NC15eXlfNVdhU1hjdXl2YmtGQTkyR1hKWHpKNERIbWR2bGROZ3hIbGozMXBldnpsdmZWa3lrNEl4MjZMNEk5eDdWb0xsWGppaWNzQnRvR0FoSmtJTjZ1akxwOE1lRGpNLVZxZVppMHFMbFFuUWI1UVRFeDJKSVMwd1AwSGd1YXNqek5rNEFrRVFGVjNhbVlKaUVtV2oySWVUV3VIUQ?oc=5",
-        "source": "shattered.io",
-        "date": "Sun, 20 Dec 2026 05:18:17 GMT"
-      },
-      {
-        "title": "What are quantum computers and why are tech companies urging us to protect ourselves against them? - CBC",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWndoMnVCRUZUMS0zOVlOaU9xVVBSTkUwRWtXRVd2clBac08xeDhCYVFHenFJMFFwTE9nVHZDbFBWNnZMMGdjczNBUnJHdDBRUnpvWlhoOUpIRkpqOHRjb0o3Mzdqcnd4STJXeVlITWQzM0xFdV9LMGNfX3E2OTNndzdFZWVPQ1pmblE?oc=5",
-        "source": "CBC",
-        "date": "Sun, 20 Dec 2026 09:03:02 GMT"
       },
       {
         "title": "Cybersecurity leaders are not alright - TechCrunch",
@@ -151,22 +151,16 @@
     ],
     "SCIENCE": [
       {
-        "title": "Scientists installed 20 cages on the seabed off California and fed sea urchins different amounts of detac - The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNNF9BWEU4X0ZBdE9Bay1IaXNGNVRJNnNuQnJ5ZXlNMnVYVXlocnVjYXJoSllKVVpWWU9QaFNLYVh2VzRETU9WX1FUSUVDQ0hBc1BlRmpyb1gxRFhBa01ZX1BRMEFQZzJqYW9EUzNpWTcyeE9FTmtYeUJXWEVXTnRjeTZBS1d1M1F3cjdDbXdJVEpqYXZDTlVYZ3lkRHdpQzJ0ZGJXeVVrUktQMF81VWlrSjhIZmRGMHdSd2VxQTN3bmJRN0VOVHJKd0x6V1pBN1BPbXQzVDZVWTVXOXdhM1d6OUJjbjJsMkdUMFFWakQ5bHNsMVE1NW52M2laVzFGdV9DVVp4SnAwSk9yLTJmTGkwS0o0Z3VPa3AxQy1wU2gxdDNuU0ZDdy1WVnlCX1JQbHpjRkplWjZvWnVaSXE5X19UWVM3UjF6bVNUaDV1U210a2txSVhHR2IwZFVlakNrNnBETU5KOHRFSDVDTURXbHVZOHlmeDVfd3d6azRCTnd1YlNJZXYzRFJJNXdSNXh0YjBuNmk4Y2hNQVVIRzg0b2Q5QVNzamt4UdIBqwNBVV95cUxNRlZJc2JiUUNZRXVteU85ZGtuU0Fid1NtdGhDTXA3blExbGYyRTI0MmVkeFViTzUxM3ZVVUNhNXJkUzh0eTZyUUVlZXNwOXlIV3U4T2U1TFdwUjh6SXRuZjVLN05leGdPNU1hYThUaUJtN0pPNUJaU24ybDN2ZF8ybFNvaHMxRE1qVjVVVlk2MjRVYzZJTm9zSGpoREQxMEtha1RuLVJYLXhkTWVHWGdTZ2lNTnQzaTJBV0VlVGx6ZXh3bXBDdDQycENPM0pCZHY1S1pmN21TbkZDelpuWEk0M1VNcWM1SmVFdHVvRldXNXN3SHNOMkppelNlVkowM0wxY05EN1drVmRXd3gyc3JIdnlxUE5tX184VFgyWU1VNWVQWjFyLUlHZkxaTDVWeGFUV0FDaHZpZlBvVjVEY3pCZ0hNQ0daN0tMWkN2aWFRdVlaaF9SVHAtQUdoREhJRXBtTG9ZVjFQUFZWbTYyUzFrckM3VUhKVGxsYlVyc3d2NTNJMHJHbHRYalV5bXVUU2Nac1pnYmpLR0RuN3lwZWstUDJwazM1THlYVVl3?oc=5",
+        "title": "Australian engineers develop super alloy twice as strong as steel; the unusual manufacturing breakthrough - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOc19OcEtsOC1TcXFrZjhlS2szV0xvalA3YWU0RGt5SXZyOFRpUDdZMlJGVlo3LTZfLUx1VVd4QWF0S2dmNm8wNi1fR0FldmtMVE5Kd1M2Z2dzWVZUT2kzckFZSWpRNjdGN0t2cXM4d3hCX1dQMGYxcmxEOFhHTWI1TDhtS25raV9FSlFPVTE2czdtdEQtRW9neEF2X3lJSTVUTmE4SmRPZFY5VFNxOV9SNDVWMHB2VUo5RGMtQnN0dzFBaXBaYno3aXctYVgxVXZuOTlPMlYzR3hlRzlJMGpPVzliSEM2cWl5TEhUSWdBRllfNFdyRjBoUVctQnlsM3RuLU4wVF80X3oyb2xjVWw3MVo3cXNIQW9PLU5yczdPSzZIOHIxQWwyUXB0VHVrVFYwa1d0aktTanBrOXhSQUFMZ2dLUHpmWnhxX3RvQ2x5U0lOWFpwV0HSAdsCQVVfeXFMTzV1NGR5SkpoQW56blo2M0FGQmpoaVE0UjhMWnhtc1ZCQm1Ec21lUU9LMXpiR2UyNERzdC1qY0VLZWI3X1dRcEw5bUotZGZfckwwbzBWMldOLTcycTBJZWlZMktnd0VMVmJGNVcyemlsYm1ubTJ3Mk5KU1JFUWJxcVZESTVQNXFmOUZiV0xMSjZGTjlqcUV0QUhPTmhoc0hxbVJITFVfZk9SbzVldWVlRktTZ3ZrY1dnbFlDVHBfcWVCNTl2d2NwNDQ1aV9UWFByOXNzNjFjVjNCT0hqOEpJTkRSVnB1T0UtMmw2TEpFSGNGRGh5UnlZTGhab0ZpTkl1TC1fSF9fbXk2T3hVSldoT0RFSGNjZXlTbkEzSWtzMGlBbTNGMEF4c09HYWhUb0dUUGUtNXBVaHZOam1ZY3NUcno5cGw5LXJJR1VIY3N0UkJMS0h0NjBTZGpCdW8?oc=5",
         "source": "The Times of India",
-        "date": "Sun, 20 Dec 2026 19:23:00 GMT"
+        "date": "Sun, 20 Dec 2026 23:30:00 GMT"
       },
       {
-        "title": "Exploring the Ethics of Scientific Discovery - Seattle Children's",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaW9xWFh3SmQxYU1jUER3Y0RHblZCSUdXZ1NaeHBiVTVtRDh1S0ViWnQ4aXdmb1VwanFpX1dTWGlzVkw0b3kwalZlSENmU0doM20zUEtOZ1dXQlg5Y3ZxcXJSbnl4WlY0NFRHaFhUMTYyeDBVU1hKMlh3dUlBalNBWmhBcjFHcm5UTEM0a1ZlNXQtUU9EdVd4SGQtZHlCMnM?oc=5",
-        "source": "Seattle Children's",
-        "date": "Sat, 19 Dec 2026 00:55:10 GMT"
-      },
-      {
-        "title": "Chinese archaeologists find 10,000-year-old relics of a lost marine civilisation - South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1lSZFhEVklrZ1Q3c0l2b012eTAwbi1ZM3JuUW42M2txbk9CQ21idFoxbERvRGJyb0gwbWsyMU12SUxNUEI0SkV0aEdWZVdPdXZGdENqVXFyRElHV3JTd3RfRktsRE1fYXY5RlFWMXFJOEtXbG5sbTJ5Y3F3aVVSem1SVEJYcERWdW4ycXlVQXJLcDBwNGNLVXIxV1BzOE96cDF4dEh2QnFCbWN2WS1OS1JnV0dhWC11WTFhZkJn0gG-AUFVX3lxTE9uWk9IZWRhV1hVWDhVVWJGaU1PY3JrSHU3MjJNc3djaVEzVU1VLWtJZmlPX3dTTVVGakZVRFdjSlRHNWNlXzNGdUxQcUpleWotT1FUaUxieWZBRndnTFNDRHlVSWJJNzBBVnRyNG5EVC1oQlhiWGYzTVVOYnNJU1FSSklFd1d2SjBSb29YQzdEeTBVXzB4OE8zb05SZ3Q2eVhjal9vVFJKVWgyXzRRWHI2ZDVNSWVvaGs4X2JTSlE?oc=5",
-        "source": "South China Morning Post",
-        "date": "Sun, 20 Dec 2026 04:00:14 GMT"
+        "title": "Geraldine Dietz Fox, Patient Advocate | NIDCD - NIH (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbHZ5Z1I5TDBkVHJxcDhZWUFCdGR6QU5mMzV1X2V5eHNsenBJR056N2h4N1hYYy1xeGRkV2t5TnZSTmtobXlXZXhlYXhJbW5Eazc4RzZoLTdLT3BValMzTGhPdXRmWmFvZUhkN2J0Rlk2ckdkVU1tNlVxbG90c0JfZzFLOE5IbjlRMk1DeVFxOXhoRzl5bDgydmhaXzk2RTd1dllVWmQ2dnJiVDFSWXpDbXREVEs?oc=5",
+        "source": "NIH (.gov)",
+        "date": "Sat, 19 Dec 2026 09:52:27 GMT"
       },
       {
         "title": "AMD Powers Lux Supercomputer For US Science And Sovereign AI - Quantum Zeitgeist",
@@ -187,16 +181,22 @@
         "date": "Sat, 19 Dec 2026 06:09:05 GMT"
       },
       {
+        "title": "Anthropic Launches Claude Conjectures With $100 Million in Grants to Advance AI-Driven Scientific Discovery - Oncodaily",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JMFpHcEVXRVZXdzZmcUtNYllvcXQwM1I3ckUwdUMzbWxQcmhNVktHRFR3eFFZMEF3czhaQjJnQW12ckd4TUs3dkl4Wl9DN0F0bFBDdlpHQUlxeE8t?oc=5",
+        "source": "Oncodaily",
+        "date": "Sat, 19 Dec 2026 17:42:55 GMT"
+      },
+      {
         "title": "XMM-Newton celebrates decade of discovery - ESA",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzVQQklybUZUamtXRktSeUU0cjlSSXl1dkIyTmlEV2RDVGplWmxGUGlockZMWXo4dW5oM1h5RTRlWEFyaS1TbjBhZ3JlQ2tlT1dBQUhKSWRGbFM1bDRmVk9XWlFlYnJZY01PYVVwOUgyRmhqOW5MRHk0Rkt0eUgyY3hGa3QxNUhZdmhrMUdIRElNV2JJeFczNnRpdzhDVGw2aGh1UURGUE5UWWtSNXpEQTVuYXQ?oc=5",
         "source": "ESA",
         "date": "Sat, 19 Dec 2026 01:24:11 GMT"
       },
       {
-        "title": "Anthropic Launches Claude Conjectures With $100 Million in Grants to Advance AI-Driven Scientific Discovery - Oncodaily",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JMFpHcEVXRVZXdzZmcUtNYllvcXQwM1I3ckUwdUMzbWxQcmhNVktHRFR3eFFZMEF3czhaQjJnQW12ckd4TUs3dkl4Wl9DN0F0bFBDdlpHQUlxeE8t?oc=5",
-        "source": "Oncodaily",
-        "date": "Sat, 19 Dec 2026 17:42:55 GMT"
+        "title": "Chinese archaeologists find 10,000-year-old relics of a lost marine civilisation - South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1lSZFhEVklrZ1Q3c0l2b012eTAwbi1ZM3JuUW42M2txbk9CQ21idFoxbERvRGJyb0gwbWsyMU12SUxNUEI0SkV0aEdWZVdPdXZGdENqVXFyRElHV3JTd3RfRktsRE1fYXY5RlFWMXFJOEtXbG5sbTJ5Y3F3aVVSem1SVEJYcERWdW4ycXlVQXJLcDBwNGNLVXIxV1BzOE96cDF4dEh2QnFCbWN2WS1OS1JnV0dhWC11WTFhZkJn0gG-AUFVX3lxTE9uWk9IZWRhV1hVWDhVVWJGaU1PY3JrSHU3MjJNc3djaVEzVU1VLWtJZmlPX3dTTVVGakZVRFdjSlRHNWNlXzNGdUxQcUpleWotT1FUaUxieWZBRndnTFNDRHlVSWJJNzBBVnRyNG5EVC1oQlhiWGYzTVVOYnNJU1FSSklFd1d2SjBSb29YQzdEeTBVXzB4OE8zb05SZ3Q2eVhjal9vVFJKVWgyXzRRWHI2ZDVNSWVvaGs4X2JTSlE?oc=5",
+        "source": "South China Morning Post",
+        "date": "Sun, 20 Dec 2026 04:00:14 GMT"
       },
       {
         "title": "Scientists discover new dinosaur species deep in the Sahara Desert - ABC News - Breaking News, Latest News and Videos",
@@ -211,19 +211,25 @@
         "date": "Sat, 19 Dec 2026 13:00:06 GMT"
       },
       {
+        "title": "Change: More Young People Now Think That Science Points to God - Walter Bradley Center for Natural and Artificial Intelligence",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmpRUFd5bDh6b0k4R1hOYnJ6dXRMWDNBem5mcE8tdkxTeEtoTzhjcXZib05tYkxzRXlvaVNyeFlrVWVBMUxKby1DTTdCb0NKYldrdll6UW8wS3JSUHkwWUF1aklKeUtDQmNtaG1NMy0wblBJalA4bDVnRW5RdnlScTRMQTM3b2ZUWFpRTW9WaUY3Uk1HRGlMUw?oc=5",
+        "source": "Walter Bradley Center for Natural and Artificial Intelligence",
+        "date": "Sun, 20 Dec 2026 16:53:05 GMT"
+      },
+      {
         "title": "Mars may still be capable of supporting life today, scientists say - Science Daily",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZzIwM0Y4NVFFSHg3MG1UUDFtODJLS0ZvSC10VnpFUXA2OF9nUkRDNjRobEN5X0RtWURFdG53UGhaOGpxcVlQeWFxWmsxUzVXSGxmYklKU251NER4a0xrNHJEREhoY0NkWnNWNGl6Yw?oc=5",
         "source": "Science Daily",
         "date": "Sat, 19 Dec 2026 13:57:21 GMT"
-      },
-      {
-        "title": "Change: More Young People Now Think That Science Points to God - Walter Bradley Center for Natural and Artificial Intelligence",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmpRUFd5bDh6b0k4R1hOYnJ6dXRMWDNBem5mcE8tdkxTeEtoTzhjcXZib05tYkxzRXlvaVNyeFlrVWVBMUxKby1DTTdCb0NKYldrdll6UW8wS3JSUHkwWUF1aklKeUtDQmNtaG1NMy0wblBJalA4bDVnRW5RdnlScTRMQTM3b2ZUWFpRTW9WaUY3Uk1HRGlMUw?oc=5",
-        "source": "Walter Bradley Center for Natural and Artificial Intelligence",
-        "date": "Sun, 20 Dec 2026 16:46:05 GMT"
       }
     ],
     "SPACE": [
+      {
+        "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope - Phys.org",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hdXJYcGk2cHdpb2puZzFhQURDemhITDUwa1R0bFR1M3g2S2hZT0xZbGZKM2xqb3NLMXVlUnJ4V0lMQUloaC01NGRXM0I4Q3hjLUt3S3QxUlNvamVzQ0s0anhsUnZTcENnQjJXbDBrcGtZNS1DNVU2NUtYTk40UQ?oc=5",
+        "source": "Phys.org",
+        "date": "Sun, 20 Dec 2026 20:30:01 GMT"
+      },
       {
         "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California - Space",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMldySHFDRlRrZ1IzSF96RjNUUm5WQjVyS0VXRHV1dGlTWWJ0Y3lOTmM3bFI0RW0wbTZYYXV5R29DTDhxa2F3Z1VWanFVTnMxZk1GVHBwWC1jODlyR2NLbmZfUmhZTEo0bEd2aWNwZW1NQ3I1N3JvR181ZlE0MnlhMndyMA?oc=5",
@@ -237,22 +243,10 @@
         "date": "Sat, 19 Dec 2026 04:39:52 GMT"
       },
       {
-        "title": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System - Universe Today",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORmpQWC1xMVF0dWxCQWVrWTZEcVF6MTAxdEJkMFplQWpwVWhXbTJiTWdRWFh2YU81aTI5T2VIN05TOTV6OUlDSVNXXzFiWDRPc3pJMzhFc3Y0OUVacnVxS1UxbFl6Q3BKYnZ6RGpPV01kMDV3OG9jcm9LcmliZ0lSN2FjWDBiS0MwVFR6MldXWmpvWi1sczdfZFdVaFJHTmhWdWVRVWZDMlpIZzU0Qmc?oc=5",
-        "source": "Universe Today",
-        "date": "Sun, 20 Dec 2026 20:24:00 GMT"
-      },
-      {
         "title": "Scientists Detect Unexpected Signal Coming From One of the Closest Stars With Planets - Futurism",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDVLM1U0cTdjNnN0RUM5VThtVDZ5MmROY0tVcjJoSUpXV0Fqam8xU0dXT2FrN2lpNmdHMEtQV2NkamFXM1kwc3dwT0RVd0Q3RWVXY21oc0FzbmZnLWFrUl9femRnNFhsMU1hOFh3SmxmelE5anVmSVc0d2JDcGJBMzRzWQ?oc=5",
         "source": "Futurism",
         "date": "Sun, 20 Dec 2026 14:47:00 GMT"
-      },
-      {
-        "title": "Artemis II's moon mission is the 1st in more than 50 years. Why did it take the US so long to return? - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN20ybDNmeUlTRG1FZ3hNaGVQdzNjeFFKcU1OcTdtWDdhWVhIWklFemZDTGNRVFVmOEk3Qk5aTmZ5a2JESVdFRG1lUHJHb1lTU1dFOWhNYlB4ZjJKcU1FamNwV3RHV1R6SnJKRVdjUV9DMHA3Zkt4UUZEYnRuaXFpRGtKTU9SdWJZbGNzQlFySnJIREtZ0gGaAUFVX3lxTE9IcXhYcDNiSmVWeXpnVzVOWFJGXy1vbDh5WG5iT0lWc0JFNUNJdGdpMDBVQnU1Qjl0YkR0UThiMDNWZ042RVpROU8xRmJGQjAyaEQzNURGbzVjUUxrS1JOQTZxcWdkNWxXdWNzVUJsQzBJSWdUSjh0enRMaGpUNml0ZlgzNkdKazNmZVVWc1VERE5ONXE1ZFI3Nnc?oc=5",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "date": "Sun, 20 Dec 2026 11:46:43 GMT"
       },
       {
         "title": "Countryman swaps racing ambitions for dreams of space - Grandprix.com",
@@ -261,22 +255,22 @@
         "date": "Sun, 20 Dec 2026 13:00:00 GMT"
       },
       {
+        "title": "Artemis II's moon mission is the 1st in more than 50 years. Why did it take the US so long to return? - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN20ybDNmeUlTRG1FZ3hNaGVQdzNjeFFKcU1OcTdtWDdhWVhIWklFemZDTGNRVFVmOEk3Qk5aTmZ5a2JESVdFRG1lUHJHb1lTU1dFOWhNYlB4ZjJKcU1FamNwV3RHV1R6SnJKRVdjUV9DMHA3Zkt4UUZEYnRuaXFpRGtKTU9SdWJZbGNzQlFySnJIREtZ0gGaAUFVX3lxTE9IcXhYcDNiSmVWeXpnVzVOWFJGXy1vbDh5WG5iT0lWc0JFNUNJdGdpMDBVQnU1Qjl0YkR0UThiMDNWZ042RVpROU8xRmJGQjAyaEQzNURGbzVjUUxrS1JOQTZxcWdkNWxXdWNzVUJsQzBJSWdUSjh0enRMaGpUNml0ZlgzNkdKazNmZVVWc1VERE5ONXE1ZFI3Nnc?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "date": "Sun, 20 Dec 2026 11:46:43 GMT"
+      },
+      {
         "title": "Space-based atomic clock network could help detect gravitational waves earlier - The Brighter Side of News",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXJ5TUtwUndwSzBySkNkQ0ZYQVdHdXJSOXdod2tkU3JKZWVJSkpQWkIxSFI3Ymg2QnFvcEVfNlUyUGF6VVVrYy1NVzh1Vjh4X1owdXIzOFNJTkdCWVFvRmdaNFRoLVlYZ3loQ2I1RWNtSkhISDJDV0liM0VINThLWXQtaXBWMnJYWGhYNUUzcmpSUEpTWGRpTkpSRjN2aTVTcVNRRmlyN1dfd2xhNUdrUVlYLWpkTlds?oc=5",
         "source": "The Brighter Side of News",
         "date": "Sun, 20 Dec 2026 12:51:00 GMT"
       },
       {
-        "title": "First images from Roman telescope foretell bright future - Phys.org",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFeWF4cGRwYUg1a1hoMVo2VzZEOUdFVFc2XzFaZkw1T05RRVlEMThYWFFaaUxJZVhOSE1IdnFheUVzdUR1dVkzUXZLV0JxbGxsZjJyek0tVEE3Sk9Ja0s5eDZMWnFiNEtrQkM1LVNsbnpnaG1rOVEyVGczVQ?oc=5",
-        "source": "Phys.org",
-        "date": "Sat, 19 Dec 2026 20:00:02 GMT"
-      },
-      {
-        "title": "US NSF VLA offers 48-hour follow-up for Rubin Observatory alerts - Interesting Engineering",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS20za0NFRkNveXlzM0dFQTBXYmV2WXloU0QwMU5FMmh1cW5JWkpFVWRXVExVWkluUDNMelJxVGFPY2dwVlRGUHhMZ2ZYSDJ3Q01CakZSM3BEWVNGbTE3ang0ZU5zaEdBcW5FWHkwSUs0Y3Z6YnVqYUdrWDNTb2xoWFRxRzhfd0k?oc=5",
-        "source": "Interesting Engineering",
-        "date": "Sun, 20 Dec 2026 13:48:00 GMT"
+        "title": "Interstellar Comet 3I/ATLAS Looks Like Our Own Space Rocks, Not an Artificial Craft - Around Prague",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS2ZuMURxT1dQYmgtVDF2RjFGRVFCTlVfb1dFZjliLVNabjBuczRmbHUwWGNyd09wV29OdGJLTU0yZGFlbHhLSzBiZFd2dzdFWVBVSjRlcThrMDdXZlVyMzF6ck9BOUpfeVoycnZReTFWcW0zNUpXek9rVTIyQ3U0UEk1UTBzX3MyQnVES0lpaVZxNHktX0c5US03d2xpVjFvMGhpMWdoV3NjU181SWRFWFljQkZJc28?oc=5",
+        "source": "Around Prague",
+        "date": "Sun, 20 Dec 2026 22:49:09 GMT"
       },
       {
         "title": "Night Sky Tonight: What to See This Week - Star Walk",
@@ -295,6 +289,12 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CRk9FUXFoZTlxZ21pWXBfc3RFV0hTWERpOFhyQzY4R284VkFsWi1EZXJqN3lhbUsyOXl0cjNQcGZIN0FFbkNLWF9aWFo0LWs4ZGowM0lYX2RlRkI5MlpCVC04NjB1ZTV4RW4xczI2SEJYbmhMV0tHSm9RZ0hHdw?oc=5",
         "source": "Royal Museums Greenwich",
         "date": "Sat, 19 Dec 2026 04:40:45 GMT"
+      },
+      {
+        "title": "First images from Roman telescope foretell bright future - Phys.org",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFeWF4cGRwYUg1a1hoMVo2VzZEOUdFVFc2XzFaZkw1T05RRVlEMThYWFFaaUxJZVhOSE1IdnFheUVzdUR1dVkzUXZLV0JxbGxsZjJyek0tVEE3Sk9Ja0s5eDZMWnFiNEtrQkM1LVNsbnpnaG1rOVEyVGczVQ?oc=5",
+        "source": "Phys.org",
+        "date": "Sat, 19 Dec 2026 20:00:02 GMT"
       }
     ],
     "ECONOMY": [
@@ -305,10 +305,28 @@
         "date": "Sun, 20 Dec 2026 16:03:33 GMT"
       },
       {
+        "title": "Australian business vulnerability to cyber attack and the threat to the economy - Ticker News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0IwTmhTdDJlNjhQdDV3NWJMbDFRY25SUDdSTGdYck40dHEwNUNDZEgycUllelB6eHQ5Vk9BUkpjWEhIWWV3MnJvYTVqOG96TTZNa2dGZkVuMEdyWDl2a0VkdjVDNXpWZ3FheEcyOUVEMlQ2QTBOWFlsMnROeVAxTllsaXFSMWVUdGM1NWJOR1ZGVzZqSUJPSnFnMXY0M2dyOXBLTQ?oc=5",
+        "source": "Ticker News",
+        "date": "Mon, 21 Dec 2026 00:23:54 GMT"
+      },
+      {
         "title": "Turkish business group TÜSIAD joins calls for 'Made in Europe' inclusion | Daily Sabah - Daily Sabah",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUFMenVWMFh1RG1kZEpteEhENUpzcWM0aThNajNIVVI4UmdBb2p5QmVlUjh5cENZd05MNlNRU1hPZWtaWXdjd0drb1otbHFoTHNPNHBrUFdWM3JGdjR1cGg1NGMzaWJ5VUEySXNXWnZRU1JMdE9qQ1owWnVoWmxzdlluMzUzS2d5UzA5ZjRpZmpZUzFtZVdQc1EzNktTRUl1T3hsTWlMZFl3SHl2LUh4REF5X0rSAboBQVVfeXFMTWQwQTRNYkJrR3BXbG9iTGZ0RXFBUXhvRzltTlpsQlBUeUVGRDRRUWx0Zl8zNnJyZHJRQVljdW9hRTEwMVZLZl9rMjdhbVhQLTc5OTNnSEVqZ19pNUFGV3hZcVU3U3ctMEZsOGUxRGlYRmV3QUJ1Z29nRU1udXpfRzlNbUVTeFlsN1pPQ29aNTRaTnRxdHZOR25iMGVjeEVBSHdVeGRRUjAxWDZaZlVlMXNfZEZPUlN1MnF3?oc=5",
         "source": "Daily Sabah",
         "date": "Sun, 20 Dec 2026 09:52:22 GMT"
+      },
+      {
+        "title": "Governor-Elect Phil Weiser Announces Cabinet Appointees For Economic Growth - Yellow Scene Magazine",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDZER2xoVVZiZUhYbWVsOWllVkxMeGs2b0I4RVJRaFJ4bWZvNXlDTThiazc2dHprM25rakRMTzBYX2RWVHlTbk5DcUd6bmM4cEJGNXRQUXFYUUJabUx6MGluWS01T2hKNWNTTmZzcnctaWxnd2tLQ2pJSm04eWRyTXQ3MENFN0hEQjktSUxRTU8yWkJuVTZkOXhkeXRJTXlFYU9ESWpMc1E3NDRvdm1URA?oc=5",
+        "source": "Yellow Scene Magazine",
+        "date": "Sun, 20 Dec 2026 22:42:31 GMT"
+      },
+      {
+        "title": "Somalia's Economy Grew 3.1% in 2025, Slowest Among East African Neighbours - Garowe Online",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVnJXWHg2ZTRMbFRLMzljOTFEMjA3TnZfX1RFTUVTeXUyUmVrZTdJdVdLSHFUZEJES1Z6S0owczdna05qSHNxQjJ4dUVsTkpJUzJwZUJ1N3hsRDVoNTg1MkNWSzduc2pVaVRMQlBDeVpNVzJyNWxJM3gtbGdBbGlSblRqZjN1U1FvUlBTaVI3WUpMYU81dGl5MEdIaGtwN0w0VmZBQjlCREtYSHVSMmNZYVAxQUthT09vRFFZ?oc=5",
+        "source": "Garowe Online",
+        "date": "Sun, 20 Dec 2026 20:47:00 GMT"
       },
       {
         "title": "CIRI acquires Connecticut aircraft parts maker in second aerospace deal of 2026 - Tribal Business News",
@@ -317,28 +335,16 @@
         "date": "Sun, 20 Dec 2026 16:42:38 GMT"
       },
       {
-        "title": "Somalia's Economy Grew 3.1% in 2025, Slowest Among East African Neighbours - Garowe Online",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVnJXWHg2ZTRMbFRLMzljOTFEMjA3TnZfX1RFTUVTeXUyUmVrZTdJdVdLSHFUZEJES1Z6S0owczdna05qSHNxQjJ4dUVsTkpJUzJwZUJ1N3hsRDVoNTg1MkNWSzduc2pVaVRMQlBDeVpNVzJyNWxJM3gtbGdBbGlSblRqZjN1U1FvUlBTaVI3WUpMYU81dGl5MEdIaGtwN0w0VmZBQjlCREtYSHVSMmNZYVAxQUthT09vRFFZ?oc=5",
-        "source": "Garowe Online",
-        "date": "Sun, 20 Dec 2026 20:47:25 GMT"
-      },
-      {
-        "title": "Buyers facing ‘historically low’ housing affordability - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDBObmlzbVhhSmpNbUVqdjFyMnh3VS1ya2dhcXJMLVlzQ2tYamI2dWEwVmp2ZWZyQ1BMeC1JbUVhU0JBS014dHkzb2IwalhEOWFURG1JLUs2SklXM1B6SnU1NGN4RHhXbG1DVFR3U2JIU1JocHpveWI0bDh4TmtRQzFvRG9rS2lvOGhMdFJLU1NJaHE4OFN5SkdmTVpUWnJQcXN6T2VWSE9Nck5hWGNr0gG0AUFVX3lxTFBid20zSGszclVhSHp0a0MyR0ZOV0dtOGxQS1JPTW1fbjBReDRsRjlEMF9LUWlFbXFxRGFRT05NcFNuYnh2bFhPMzgzZWFidkxUYzZKU1p6bDlDWW1fZ2ZSdWltRHgyVFlKZmZiQ3BxVXVmSHBfRlNETl9NX1JlMGFHWTZBWVBZcDJsR2JxRVl3WnpmNHdqV2gxT3hhTmtjVHBnemM3ZnhwZUxPajgwXzg1b2hFcQ?oc=5",
-        "source": "The Hill",
-        "date": "Fri, 18 Dec 2026 22:22:00 GMT"
+        "title": "Talking Business with Tom Garrity: Why family businesses matter - The Morning Call",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmNvM0hEQTdndHJRVF9XcXliaU9ST09IbnhvT0ZSbDR6ZkdfNVd2MzczNW5vVUdHRDQtcUZfR1hoSkszWHRpTHdGTmRjaVAzQWROZGUwTG40Y2NETmRUOEVWc3gyalN5MVBOamthalF6b0tCVzVVT0M1c0xXRWVub256OEhEMVhld2dzemgzUkRYQ3NxN2JKYzRaaUU?oc=5",
+        "source": "The Morning Call",
+        "date": "Sat, 19 Dec 2026 13:00:32 GMT"
       },
       {
         "title": "Greece Sets 51,700 Tax Checks for 2027, Including Businesses and Property Transfers - GreekReporter.com",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTSVlxcW4xb3dwQ01ERU13UjItaWVNWDdnZHI2QmxfMDZrNmF4bDhOT0xKdkFIYWRNTEs4clVVYTZFLXBZOXpMS0JDcmlFSktXTWVZdTBjN2g3aGN4V0hMNGNjOVVwUEtZNUo3RA?oc=5",
         "source": "GreekReporter.com",
         "date": "Sun, 20 Dec 2026 07:01:35 GMT"
-      },
-      {
-        "title": "Talking Business with Tom Garrity: Why family businesses matter - The Morning Call",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmNvM0hEQTdndHJRVF9XcXliaU9ST09IbnhvT0ZSbDR6ZkdfNVd2MzczNW5vVUdHRDQtcUZfR1hoSkszWHRpTHdGTmRjaVAzQWROZGUwTG40Y2NETmRUOEVWc3gyalN5MVBOamthalF6b0tCVzVVT0M1c0xXRWVub256OEhEMVhld2dzemgzUkRYQ3NxN2JKYzRaaUU?oc=5",
-        "source": "The Morning Call",
-        "date": "Sat, 19 Dec 2026 13:00:32 GMT"
       },
       {
         "title": "Economic diversification, integration drive Macao's growth: business representative - 巴士的報",
@@ -363,12 +369,6 @@
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wcDFNazc0TXAyOUZCQmgxOVJrS09QcXlRWW9RbVJtSWdvUVM3cTB6VXF3VTZYNjRxWXczendaR3cwVXVsRHlQZmZVUUpNREZIODhsc08zUlo4eVFvZnduZlNB?oc=5",
         "source": "Global Times",
         "date": "Sun, 20 Dec 2026 04:13:00 GMT"
-      },
-      {
-        "title": "Apply Now for the EU-Funded ESG and Circular Economy Consultant Training Programme 2026/2027 in Vietnam - Global South Opportunities",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TcGhKOFRLRTQ0cjNhUk9YZm9oMXRwNDhYdjNtOG41V2NMd0hoaTluM1JBZGE2UUpldU9GRTA5N3pVT3RSSllyQ015aERhMlJJQ19RanZtUl9wRS05MTV3M2dEZnNtdlV4eDRYRDVXbFU?oc=5",
-        "source": "Global South Opportunities",
-        "date": "Sun, 20 Dec 2026 18:53:06 GMT"
       }
     ]
   }
